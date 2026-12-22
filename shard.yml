@@ -1,0 +1,10 @@
+name: ara3836
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Braille Materials Planner — planner of braille & tactile relief adaptations with steps, estimated costs and priorities (ARA 3836, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3836:
+    main: src/main.cr
