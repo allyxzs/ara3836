@@ -1,0 +1,33 @@
+{
+ "n": 3836,
+ "name": "Braille Materials Planner",
+ "function": "planner of braille & tactile relief adaptations with steps, estimated costs and priorities",
+ "palette": "#e2e8f0",
+ "layout": "dial",
+ "port": 38360,
+ "defaults": [
+  34.0,
+  6.0,
+  225.0,
+  8.0
+ ],
+ "result": [
+  7650.0,
+  5.67,
+  23.53,
+  42.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 104 #e2e8f044 84 30 58 58 46 #e2e8f084 35 78 20 102 14\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"8\" stroke-dasharray=\"12 9\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"104\" r=\"8\" fill=\"#e2e8f0\"/><circle cx=\"102\" cy=\"14\" r=\"8\" fill=\"#e2e8f0\"/></svg>"
+}
